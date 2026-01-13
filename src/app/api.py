@@ -8,6 +8,8 @@ from .services.qa_service import answer_question
 from .services.indexing_service import index_pdf_file
 
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Class 12 Multi-Agent RAG Demo",
     description=(
